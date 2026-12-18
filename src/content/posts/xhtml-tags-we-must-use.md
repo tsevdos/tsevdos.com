@@ -68,13 +68,11 @@ tags:
 ```html
 <blockquote cite="http://www.tsevdos.com/2009/04/28/mobifyme/">
   <p>
-    Η υπηρεσία ονομάζεται Mobify και σου επιτρέπει να δημιουργήσεις σχετικά εύκολα μια custom mobile
-    έκδοση του site σου.
+    Η υπηρεσία ονομάζεται Mobify και σου επιτρέπει να δημιουργήσεις σχετικά εύκολα μια custom mobile έκδοση του site
+    σου.
   </p>
 </blockquote>
 <abbr title="Limited">Ltd.</abbr>
-<cite cite="http://www.tsevdos.com/2009/05/22/maka-site/"
-  >Το πιο τραγικό site που έχει φτιαχτεί!</cite
->
+<cite cite="http://www.tsevdos.com/2009/05/22/maka-site/">Το πιο τραγικό site που έχει φτιαχτεί!</cite>
 <acronym title="Web Content Accessibility Guidelines">WCAG</acronym>
 ```

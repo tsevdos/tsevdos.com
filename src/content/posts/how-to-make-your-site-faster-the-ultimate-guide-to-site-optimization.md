@@ -25,13 +25,7 @@ tags:
 Ερχόμαστε λοιπόν στην client-side μεριά όπου μπορούμε να κάνουμε πολλά και ενδιαφέροντα πράγματα… Πρώτα απ’ όλα μπορούμε να ελαχιστοποιήσουμε τα requests των style μας χρησιμοποιώντας όσο των δυνατών λιγότερα CSS αρχεία γίνεται, όπως για παράδειγμα ένα κεντρικό αρχείο που θα περιλαμβάνει όλα τα style μας, ή έστω 2 - 3 εάν υπάρχουν και styles μόνο για τον IE, για print, κτλ. Αυτό με ακόμα πιο απλά λόγια σημαίνει πως καλό θα είναι να περιορίσουμε στο ελάχιστο τα stylesheet που κάνουμε link στην markup μας χρησιμοποιώντας το
 
 ```html
-<link
-  rel="stylesheet"
-  href="stylesheets/screen.css"
-  type="text/css"
-  media="screen"
-  charset="utf-8"
-/>
+<link rel="stylesheet" href="stylesheets/screen.css" type="text/css" media="screen" charset="utf-8" />
 ```
 
 αλλά και στα ίδια τα styles χρησιμοποιώντας τον
