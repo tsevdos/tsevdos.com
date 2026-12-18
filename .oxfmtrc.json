@@ -5,5 +5,8 @@
   "singleQuote": false,
   "trailingComma": "all",
   "arrowParens": "always",
-  "ignorePatterns": ["public/**", "*.md", "*.mdx"]
+  "astro": {
+    "compressHTML": "html"
+  },
+  "ignorePatterns": ["public/**"]
 }

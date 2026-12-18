@@ -52,12 +52,7 @@ tags:
   rel="alternate"
   href="http://someplace.com/manual/postscript.ps"
 />
-<link
-  rel="Start"
-  title="The first page of the manual"
-  type="text/html"
-  href="http://someplace.com/manual/start.html"
-/>
+<link rel="Start" title="The first page of the manual" type="text/html" href="http://someplace.com/manual/start.html" />
 ```
 
 Μείνετε συντονισμένοι και για τα επόμενα!
