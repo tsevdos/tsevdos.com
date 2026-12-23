@@ -10,16 +10,12 @@ const categories = await getCategories();
       <div class="space-y-6">
         <h2 class="text-sm uppercase font-semibold tracking-wider text-gray-400">Categories</h2>
         <nav class="flex flex-col space-y-3">
-          {
-            categories.map((category) => (
-              <a
-                class="font-medium text-gray-300 hover:text-gray-400"
-                href={`/category/${encodeURIComponent(category)}/page/1`}
-              >
-                {category}
-              </a>
-            ))
-          }
+          {categories.map((category) => <a
+            class="font-medium text-gray-300 hover:text-gray-400"
+            href={`/category/${encodeURIComponent(category)}/page/1`}
+          >
+            {category}
+          </a>)}
         </nav>
       </div>
       <div class="space-y-6">
@@ -85,36 +81,33 @@ const categories = await getCategories();
             rel="noreferrer"
             class="font-medium text-gray-300 hover:text-gray-400 underline"
           >
-            jamstack
-          </a>{" "}
-           εργαλεία και τεχνολογίες, όπως το{" "}
+            jamstack </a
+          >{" "} εργαλεία και τεχνολογίες, όπως το{" "}
           <a
             href="https://astro.build"
             target="_blank"
             rel="noreferrer"
             class="font-medium text-gray-300 hover:text-gray-400 underline"
           >
-            Astro
-          </a>{" "}
-           για static site generation (SSG),{" "}
+            Astro </a
+          >{" "} για static site generation (SSG),{" "}
           <a
             href="https://www.cloudflare.com"
             target="_blank"
             rel="noreferrer"
             class="font-medium text-gray-300 hover:text-gray-400 underline"
           >
-            Cloudflare
-          </a>{" "}
-           για edge hosting και functions, και τέλος{" "}
+            Cloudflare </a
+          >{" "} για edge hosting και functions, και τέλος{" "}
           <a
             href="https://tailwindcss.com"
             target="_blank"
             rel="noreferrer"
             class="font-medium text-gray-300 hover:text-gray-400 underline"
           >
-            Tailwind CSS
-          </a>{" "}
-           για theming.
+            Tailwind CSS </a
+          >{" "}
+          για theming.
         </p>
       </div>
     </div>

@@ -23,16 +23,12 @@ const pages = await getCollection("pages");
         class="flex flex-col text-center md:flex-row md:items-center md:justify-between space-y-6 md:space-y-0 md:space-x-10"
       >
         <nav class="space-x-4 md:space-x-6">
-          {
-            pages.map(({ id, data: { title } }) => (
-              <a
-                href={`/${id}`}
-                class="font-semibold text-gray-300 hover:text-gray-400 hover:underline"
-              >
-                {title}
-              </a>
-            ))
-          }
+          {pages.map(({ id, data: { title } }) => <a
+            href={`/${id}`}
+            class="font-semibold text-gray-300 hover:text-gray-400 hover:underline"
+          >
+            {title}
+          </a>)}
         </nav>
       </div>
     </div>

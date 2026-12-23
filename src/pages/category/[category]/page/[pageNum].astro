@@ -17,9 +17,7 @@ export const getStaticPaths = (async () => {
   const categories = await getCategories();
   const categoryPages = await Promise.all(
     categories.map(async (category) => {
-      const categoryPosts = await getCollection("posts", ({ data }) =>
-        data.categories.includes(category),
-      );
+      const categoryPosts = await getCollection("posts", ({ data }) => data.categories.includes(category));
 
       return {
         category,
@@ -45,15 +43,9 @@ const pagedCategoryPosts = getPageOfPosts(allCategoryPostsSorted, pageNumInt);
 const paginationPros = getPagination(pageNumInt, allCategoryPostsSorted.length);
 ---
 
-<Layout
-  title={`${category} - ${Config.title}`}
-  description={`${category} - ${Config.title}`}
-  url={href}
->
+<Layout title={`${category} - ${Config.title}`} description={`${category} - ${Config.title}`} url={href}>
   <div class="space-y-6 container mx-auto px-4 py-12 lg:px-8 lg:py-32 xl:max-w-7xl">
-    <h2 class="text-center text-3xl md:text-4xl md:text-left font-extrabold">
-      Category: {category}
-    </h2>
+    <h2 class="text-center text-3xl md:text-4xl md:text-left font-extrabold">Category: {category}</h2>
     <hr />
     <div class="flex flex-col">
       {pagedCategoryPosts.map((post) => <PostPreview {...post} />)}

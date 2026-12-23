@@ -5,32 +5,34 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "bun run check && astro build && cp ./_redirects ./dist",
+    "build": "bun check:types && astro build && cp ./_redirects ./dist",
     "preview": "astro preview",
-    "check": "bun check:lint && bun check:format && astro check",
-    "check:lint": "bunx oxlint",
-    "check:format": "bunx oxfmt --check",
-    "fix": "bunx fix:lint && bunx fix:format",
-    "fix:lint": "bunx oxlint --fix",
-    "fix:format": "bunx oxfmt",
+    "check": "bun check:types && bun check:lint && bun check:format",
+    "check:types": "astro sync && tsc --noEmit --runExternalCode",
+    "check:lint": "oxlint",
+    "check:format": "oxfmt --check",
+    "fix": "bun fix:lint && bun fix:format",
+    "fix:lint": "oxlint --fix",
+    "fix:format": "oxfmt",
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "0.9.9",
-    "@astrojs/mdx": "7.0.3",
-    "@astrojs/rss": "4.0.19",
-    "@astrojs/sitemap": "3.7.3",
+    "@astrojs/check": "0.9.12",
+    "@astrojs/mdx": "8.2.0",
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.8",
     "@tailwindcss/typography": "^0.5.20",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.1.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
     "astro-integration-lottie": "^0.3.2",
     "lottie-web": "^5.13.0",
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "oxfmt": "^0.59.0",
-    "oxlint": "^1.74.0",
-    "prettier": "^3.9.5",
-    "typescript": "^6.0.3"
+    "@astrojs/ts-content-mapper": "^0.2.1",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
   }
 }
